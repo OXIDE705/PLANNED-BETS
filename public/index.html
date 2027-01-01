@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102747">
+  <title>PLANNED BETS | Football Intelligence</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a href="#" class="brand">
+    <span class="brand-icon">PB</span>
+    <span>PLANNED <strong>BETS</strong></span>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle">☰</button>
+
+  <nav id="navigation">
+    <a href="#dashboard">Dashboard</a>
+    <a href="#fixtures">Fixtures</a>
+    <a href="#analysis">Predictions</a>
+    <a href="#slip">Slip Analyzer</a>
+    <a href="#transfers">Transfers</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="dashboard">
+  <div class="hero-content">
+    <span class="eyebrow">FOOTBALL INTELLIGENCE</span>
+    <h1>PLAN YOUR BETS.<br><span>THINK SMARTER.</span></h1>
+    <p>
+      Clear football statistics, match insights and betting slip analysis
+      to help you make more informed decisions.
+    </p>
+    <div class="hero-actions">
+      <a href="#analysis" class="btn primary">Explore Predictions</a>
+      <a href="#slip" class="btn secondary">Analyse My Slip</a>
+    </div>
+  </div>
+  <div class="hero-mark">
+    <span>PB</span>
+    <small>DATA • DISCIPLINE • DECISIONS</small>
+  </div>
+</section>
+
+<section class="stats-grid">
+  <article class="stat-card">
+    <span>Football Fixtures</span>
+    <strong id="fixtureCount">--</strong>
+    <small>Available matches</small>
+  </article>
+  <article class="stat-card">
+    <span>Data Connection</span>
+    <strong id="dataStatus">Checking</strong>
+    <small>Football data service</small>
+  </article>
+  <article class="stat-card">
+    <span>Analysis Engine</span>
+    <strong>READY</strong>
+    <small>Slip calculations</small>
+  </article>
+</section>
+
+<section class="content-section" id="fixtures">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">MATCH CENTRE</span>
+      <h2>Football Fixtures</h2>
+      <p>Upcoming and recent matches.</p>
+    </div>
+    <button class="btn secondary" id="refreshFixtures">Refresh</button>
+  </div>
+  <div id="fixturesList" class="fixtures-grid">
+    <div class="empty-state">Loading football fixtures...</div>
+  </div>
+</section>
+
+<section class="content-section" id="analysis">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">SMART FOOTBALL INSIGHTS</span>
+      <h2>Match Predictions</h2>
+      <p>Use available match statistics to assess possible outcomes.</p>
+    </div>
+  </div>
+  <div class="analysis-panel">
+    <div class="analysis-icon">◎</div>
+    <div>
+      <h3>Make informed decisions</h3>
+      <p>
+        Our analysis focuses on team performance, match results and
+        statistical indicators. We will show estimates, not guarantees.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="content-section" id="slip">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">BETTING DECISION SUPPORT</span>
+      <h2>Best Slip Analyzer</h2>
+      <p>Enter your selections and decimal odds to assess your slip.</p>
+    </div>
+  </div>
+
+  <div class="slip-panel">
+    <div id="selectionList"></div>
+
+    <button class="btn secondary" id="addSelection">
+      + Add Selection
+    </button>
+
+    <button class="btn primary full-width" id="analyzeSlip">
+      Analyse My Slip
+    </button>
+
+    <div id="slipResult" class="result-panel">
+      Your slip analysis will appear here.
+    </div>
+  </div>
+</section>
+
+<section class="content-section" id="transfers">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">FOOTBALL NEWS</span>
+      <h2>Transfer News</h2>
+      <p>Latest football transfer stories.</p>
+    </div>
+    <button class="btn secondary" id="refreshTransfers">Refresh</button>
+  </div>
+
+  <div id="transfersList" class="news-list">
+    <div class="empty-state">Loading transfer news...</div>
+  </div>
+</section>
+
+<section class="disclaimer">
+  <strong>BET RESPONSIBLY</strong>
+  <p>
+    No guaranteed wins. Predictions are estimates based on available
+    information. Only stake what you can afford to lose.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <strong>PLANNED BETS</strong>
+  <span>Football intelligence. Better decisions.</span>
+  <small>© 2027 PLANNED BETS</small>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
